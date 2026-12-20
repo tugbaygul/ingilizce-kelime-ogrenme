@@ -59,3 +59,5 @@ OpenAI Codex, verilen özelliklere göre uygulama kodunu, başlangıç listesini
 testleri ve bu belgeyi hazırladı. Kodun anlaşılır olması için Türkçe adlar
 ve açıklamalar kullandı. Testleri iki Python sürümünde çalıştırdı ve
 bulut masaüstünde uygulamanın açılışını kontrol etti.
+
+ChatGPT, proje konusunun belirlenmesi, uygulama özelliklerinin planlanması, GitHub ve Codex bağlantısının kurulması, Codex'e verilen komutların hazırlanması ve uygulamanın test edilmesi süreçlerinde rehberlik amacıyla kullanıldı. Geliştirilen uygulama kendi bilgisayarımda çalıştırılarak özellikleri kontrol edildi.
