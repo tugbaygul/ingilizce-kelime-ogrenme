@@ -1,0 +1,22 @@
+[
+  {"ingilizce": "airport", "turkce": "havaalanı"},
+  {"ingilizce": "borrow", "turkce": "ödünç almak"},
+  {"ingilizce": "bridge", "turkce": "köprü"},
+  {"ingilizce": "careful", "turkce": "dikkatli"},
+  {"ingilizce": "cloudy", "turkce": "bulutlu"},
+  {"ingilizce": "decide", "turkce": "karar vermek"},
+  {"ingilizce": "dentist", "turkce": "diş hekimi"},
+  {"ingilizce": "empty", "turkce": "boş"},
+  {"ingilizce": "expensive", "turkce": "pahalı"},
+  {"ingilizce": "forest", "turkce": "orman"},
+  {"ingilizce": "invite", "turkce": "davet etmek"},
+  {"ingilizce": "journey", "turkce": "yolculuk"},
+  {"ingilizce": "kitchen", "turkce": "mutfak"},
+  {"ingilizce": "library", "turkce": "kütüphane"},
+  {"ingilizce": "neighbour", "turkce": "komşu"},
+  {"ingilizce": "pocket", "turkce": "cep"},
+  {"ingilizce": "remember", "turkce": "hatırlamak"},
+  {"ingilizce": "ticket", "turkce": "bilet"},
+  {"ingilizce": "umbrella", "turkce": "şemsiye"},
+  {"ingilizce": "village", "turkce": "köy"}
+]
